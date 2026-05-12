@@ -2,7 +2,7 @@ package br.com.zenon;
 
 import java.math.BigDecimal;
 
-public record Transactional(
+public record Transaction(
         int step,
         TransactionType type,
         BigDecimal amount,
